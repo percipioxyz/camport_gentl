@@ -1,3 +1,22 @@
+R2.1.15
+1. GenICam标准相机增加CalibLensIntrinsicValueSelector和CalibLensExtrinsicValueSelector以读取标定参数
+2. GenICam标准相机支持使用Region传输
+3. 修复非GenICam标准相机CaptureTimeUs定值问题
+4. 修复非GenICam标准相机PresetMode列表读取错误问题
+5. 修复非GenICam标准相机GainSelector读取错误问题
+6. 修复非GenICam标准相机BalanceWhiteAuto、ExposureAuto属性为布尔类型
+7. 修复非GenICam标准相机DepthQuality列表错误问题
+8. 增加非GenICam标准相机遗漏的属性
+9. 增加非GenICam相机rectified intrinsic和rect rotation标定参数的读取
+10. 修复非GenICam相机老版本固件无法读取ExposureTime范围和值的问题
+11. 修复非GenICam相机DeviceTemperature读取错误问题
+12. 修复帧率异常低下问题
+13. 修复非GenICam相机读不到cti版本号的问题
+14. 修复非GenICam相机AEC ROI参数无法读取的问题
+15. 删除示例程序fetchframe_RGBD
+16. 关闭TY图像硬件加速（TYImageProcesAcceEnable）
+17. TYCAM SDK升级至4.2.42
+
 R2.1.12
 1.新增Aarch64 架构支持
 2.更新AlignMode 节点文本描述
